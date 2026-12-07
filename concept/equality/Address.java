@@ -3,7 +3,7 @@ package concept.equality;
 import java.util.Objects;
 
 public class Address {
-    private String city;
+    private final String city;
 
     public Address(String city){
         this.city = city;

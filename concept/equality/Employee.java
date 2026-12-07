@@ -16,8 +16,8 @@ public class Employee implements Comparable<Employee> {
 
     @Override
     public int compareTo(Employee e) {
-        if(this.salary > e.salary) return 1;
-        else if(this.salary < e.salary) return -1;
-        else return this.name.compareTo(e.name);
+        int result = Integer.compare(this.salary, e.salary);
+        if(result == 0) return this.name.compareTo(e.name);
+        return result;
     }
 }

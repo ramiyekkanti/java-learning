@@ -21,6 +21,6 @@ public class BrokenStudent {
 
     @Override
     public String toString(){
-        return "Student[" + id + ", " + name + "]";
+        return "BrokenStudent[" + id + ", " + name + "]";
     }
 }

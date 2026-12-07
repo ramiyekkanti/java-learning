@@ -3,12 +3,12 @@ package concept.equality;
 import java.util.Objects;
 
 public class Book {
-    private final String ISBN;
+    private final String isbn;
     private final String title;
     private final double price;
 
-    public Book(String ISBN, String title, double price){
-        this.ISBN = ISBN;
+    public Book(String isbn, String title, double price){
+        this.isbn = Objects.requireNonNull(isbn);
         this.title = title;
         this.price = price;
     }
@@ -20,16 +20,16 @@ public class Book {
             return false;
 
         Book other = (Book) obj;
-        return this.ISBN == other.ISBN;
+        return Objects.equals(this.isbn, other.isbn);
     }
 
     @Override
     public int hashCode(){
-        return Objects.hash(ISBN);
+        return Objects.hash(isbn);
     }
 
     @Override
     public String toString(){
-        return "Book: [" + ISBN + ", " + title + ", " + price + "]";
+        return "Book: [" + isbn + ", " + title + ", " + price + "]";
     }
 }
